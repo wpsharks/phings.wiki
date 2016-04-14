@@ -20,4 +20,4 @@
 
 ---
 
-**See also:** `src/psr4/targets.xml` where additional details can be reviewed if you like.
+**See also:** [`src/psr4/targets.xml`](https://github.com/websharks/phings/blob/master/src/psr4/targets.xml) where additional details can be reviewed if you like.
