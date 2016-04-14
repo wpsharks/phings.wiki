@@ -17,3 +17,7 @@
 - `$ phing codex` (should only be used by the project lead or Codex maintainer). This builds a Codex for the project; based on docBlocks.
 
 - `$ phing release` (should only be used by the project lead). This performs a release of the software. As of right now, it only handles commit/push operations for the lite variation.
+
+---
+
+**See also:** `src/psr4/targets.xml` where additional details can be reviewed if you like.
