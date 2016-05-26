@@ -16,7 +16,9 @@
 
 - `$ phing codex` (should only be used by the project lead or Codex maintainer). This builds a Codex for the project; based on docBlocks.
 
-- `$ phing release` (should only be used by the project lead). This performs a release of the software. As of right now, it only handles commit/push operations for the lite variation.
+- `$ phing release` (should only be used by the project lead). This performs a release of the software. See: https://github.com/websharks/phings/wiki/GitHub-Releases
+
+- `$ phing rc-release` (should only be used by the project lead). This performs a release of the software. See: https://github.com/websharks/phings/wiki/GitHub-Releases
 
 ---
 
