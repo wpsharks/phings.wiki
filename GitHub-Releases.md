@@ -3,29 +3,42 @@
 From the dev branch, type:
 
 ```bash
-$ phing full-build-all
-$ git add --all && git commit -m 'Updating build.'
-$ phing rc-release
+$ git checkout 000000-dev
+$ phing release-rc # Prepares a new RC release and moves you to that branch.
+$ phing full-build-all # When you're ready to begin the build.
 ```
+
+_From this point on, when building in this branch, the `project_version` is locked to the feature branch name; i.e., `feature/16xxxx-RC` in the branch name results in `project_version=16xxxx-RC` without fail. This allows you to build and rebuild, without inadvertently deviating from the intended use of this branch; i.e., to prepare an RC release matching the version in the branch name._
+
+### Finishing the RC Release
+
+```bash
+$ phing release-rc # While on the release branch.
+```
+
+_In short, running the command a second time against a release branch of the same type (i.e., an RC branch) results in the release being finalized. This includes tagging the release, uploading distros to GitHub, etc._
 
 ## Formal GitHub Release w/ Phing
 
-From the dev branch, type:
+A formal release can occur based on the dev branch or based on any existing release branch of a different type; e.g., basing it on a previous RC release, which is what I'll show in this example.
 
-```bash
-$ phing full-build-all
-$ git add --all && git commit -m 'Updating build.'
-$ phing release
-```
-
-Or, from a previous `release/` branch, you can do a new release that is based on that previous release branch; e.g., a formal release that is based on a previous RC release.
+From an existing RC release branch, type:
 
 ```bash
 $ git checkout release/16xxxx-RC
-$ phing full-build-all
-$ git add --all && git commit -m 'Updating build.'
-$ phing release
+$ phing release # Prepares a new formal release and moves you to that branch.
+$ phing full-build-all # When you're ready to begin the build.
 ```
+
+_From this point on, when building in this branch, the `project_version` is locked to the feature branch name; i.e., `feature/16xxxx` in the branch name results in `project_version=16xxxx` without fail. This allows you to build and rebuild, without inadvertently deviating from the intended use of this branch; i.e., to prepare a formal release matching the version in the branch name._
+
+### Finishing the Release
+
+```bash
+$ phing release # While on the release branch.
+```
+
+_In short, running the command a second time against a release branch of the same type (i.e., an formal release branch) results in the release being finalized. This includes tagging the release, uploading distros to GitHub, etc._
 
 ---
 
@@ -41,16 +54,8 @@ $ phing release
 - It knows how to create annotated git release tags for you.
 - It knows how to upload the `.zip`, `.tar.gz`, and a possible `.phar` file to GitHub for you.
 - It knows how to collect the changelog entries and attach those to your GitHub release.
-- It knows how to do an RC release; e.g., `release/16xxxx-RC` and without merging into master.
-- It knows how to do a formal release where `release/16xxxx` is created automatically, then merged into master.
 - It knows how to flag an RC release on GitHub as a pre-release automatically.
 - It knows that a Pro release should always be posted as a Draft only and not made public.
 - It knows how to present you with URLs (when it's done) that lead to the GitHub release pages.
-- It knows how to automatically do the lite variation release also. In the case of an RC release, only the dev branch is updated on the remote. In the case of a formal release, both the dev and master branches are updated; i.e., the dev branch is merged into master before the annotated release tag is created.
-- It's smart enough to stop when any of the following are not as expected:
-  - You must run `$ phing release` from either the dev branch, or from an existing release branch that you want to base the new release on. It's also able to detect if you're doing a release from an existing release that is an exact match to the release you're asking it to perform.
-  - If you have a dirty repo it stops.
-  - If the remote has commits that you do not, it stops.
-  - If the remote already has an identical release tag, it stops.
-  - If the remote already has an identical release/ branch, it stops.
-  - If your repo is missing a dev or master branch, or if either of them are not already associated with a remote tracking branch as would be expected, it stops.
+- It knows how to automatically do the lite variation release also.
+- and a few other things too, seen in responses you receive when performing various tasks.
