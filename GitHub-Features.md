@@ -74,3 +74,9 @@ _**Note:** If the project lead didn't like my work, or if there was a discussion
 ### What if I never run `$ phing feature-finish`?
 
 That's fine. To be honest, I don't run this command much myself. Instead, every now and then I'll do a review of my local repo and clean things up manually. I also have some aliases that I use to help tidy-up my local repos. So again, running `$ phing feature-finish` is only a formality. See previous FAQ for details.
+
+---
+
+## Referencing [WebSharks Hubflow](https://github.com/websharks/hubflow) Diagram
+
+![](https://camo.githubusercontent.com/9bde6fb64a9542a572e0e2017cbb58d9d2c440ac/687474703a2f2f6e7669652e636f6d2f696d672f6769742d6d6f64656c4032782e706e67)
