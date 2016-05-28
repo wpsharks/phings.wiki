@@ -61,10 +61,6 @@ It's easiest to work on one feature branch at a time, and when you're done, work
 
 In short, you don't need to 'finish' every single feature before you start a new one. It's important to realize that 'finishing' is only a formality. It's not a requirement in our workflow; i.e., 'finishing' is mostly about keeping your local repo clean and tidy. It's about you removing old feature branches that no longer exist at GitHub because they were merged in by the project lead after a review.
 
-So there is a difference between you being 'done' with a feature, and actually 'finishing' a feature. You can be done with a feature when the work is complete, and then formally 'finish' it once the project lead has reviewed and merged your feature into the official copy of the dev branch.
-
-I like to think of it like this:
-
 - **done** = When I have made the changes, committed them, and pushed them for review; i.e., there is an open PR and it has a green build status. At this point, I will start a new feature branch and work on something else while I'm waiting for the project lead to review my work.
 
 - **completely done** ... I am not completely done until the project lead reviews my work and merges it into the official dev branch. When this occurs (if this occurs), I consider myself completely done with the feature branch. Until then, I need to keep a local copy of my feature branch in case I need to pull changes proposed by the project lead, or go back and make more changes to satisfy the project lead after a review.
