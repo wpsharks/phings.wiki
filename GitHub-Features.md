@@ -30,7 +30,7 @@
 
   ##### Example Feature Finish
 
-  When you're done making commits, and all of your work has been pushed, reviewed, and merged into the dev branch by the project lead, you are now ready to finish the feature branch and remove it.
+  _**Note:** Don't run this until you're completely done with all commits, and all of your work has been pushed, reviewed, and merged into the dev branch by the project lead; i.e., wait until the PR is closed. Then, you are now ready to finish the feature branch and remove it._
 
   ```bash
   $ git checkout feature/123
