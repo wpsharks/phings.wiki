@@ -1,3 +1,7 @@
+## Requirements
+
+- You need to have Git and you need to have the [Hub](https://github.com/github/hub) tool installed already.
+
 ## GitHub RC Release w/ Phing
 
 From the dev branch, type:
@@ -67,14 +71,6 @@ $ phing release # While on the release branch.
 
 _In short, running the command a second time against a release branch of the same type (i.e., a formal release branch) results in the release being finalized. This includes tagging the release, uploading distros to GitHub, etc._
 
----
-
-## Requirements
-
-- You need to have Git and you need to have the [Hub](https://github.com/github/hub) tool installed already.
-
----
-
 ## What does Phing save me from doing manually?
 
 - It knows how to create `release/` branches.
@@ -86,8 +82,6 @@ _In short, running the command a second time against a release branch of the sam
 - It knows how to present you with URLs (when it's done) that lead to the GitHub release pages.
 - It knows how to automatically do the lite variation release also.
 - and a few other things too, seen in responses you receive when performing various tasks.
-
----
 
 ## Referencing [WebSharks Hubflow](https://github.com/websharks/hubflow) Diagram
 
