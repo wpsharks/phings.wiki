@@ -8,9 +8,9 @@ $ phing release-rc # Prepares a new RC release and moves you to that branch.
 $ phing full-build-all # When you're ready to begin the build.
 ```
 
-_From this point on, when building in this branch, the `project_version` is locked to the feature branch name; i.e., `feature/16xxxx-RC` in the branch name results in `project_version=16xxxx-RC` without fail. This allows you to build and rebuild, without inadvertently deviating from the intended use of this branch; i.e., to prepare an RC release matching the version in the branch name._
+_From this point on, when building in this branch, the `project_version` is locked to the feature branch name; i.e., `feature/16xxxx-RC` in the branch name results in `project_version=16xxxx-RC` without fail. This allows you to build and rebuild, without inadvertently deviating from the intended use of this branch; i.e., to prepare an RC release matching the branch name._
 
-A typical workflow might include several iterations of these commands while you are tuning things in and preparing the release...
+A typical workflow might include several iterations of these commands while you are tuning things in and preparing the RC release. It's fine to build and rebuild as many times as you need to.
 
 ```bash
 # ... change something in the release/16xxxx-RC branch.
@@ -46,7 +46,7 @@ $ phing full-build-all # When you're ready to begin the build.
 
 _From this point on, when building in this branch, the `project_version` is locked to the feature branch name; i.e., `feature/16xxxx` in the branch name results in `project_version=16xxxx` without fail. This allows you to build and rebuild, without inadvertently deviating from the intended use of this branch; i.e., to prepare a formal release matching the version in the branch name._
 
-A typical workflow might include several iterations of these commands while you are tuning things in and preparing the release...
+A typical workflow might include several iterations of these commands while you are tuning things in and preparing the release. It's fine to build and rebuild as many times as you need to.
 
 ```bash
 # ... changed something in the release/16xxxx branch.
