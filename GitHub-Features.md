@@ -50,7 +50,7 @@
 
 - `$ phing feature-finish` Can be used to finish a feature branch following the WebSharks Hubflow model. You must be on an existing feature branch when calling this command. The current feature branch will be deleted if all qualifying factors allow it, and you'll be moved back to the dev branch, with all the latest changes merged in from the remote origin. Feedback is provided at the command line should there be a problem.
 
-  ##### Example Feature Finish
+  #### Example Feature Finish
 
   _**Note:** Don't run this until you're completely done with all commits, and all of your work has been pushed, reviewed, and merged into the dev branch by the project lead; i.e., wait until the PR is closed. Then, you are ready to 'finish' the feature branch and remove it._
 
