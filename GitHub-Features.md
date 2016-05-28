@@ -73,4 +73,4 @@ _**Note:** If the project lead didn't like my work, or if there was a discussion
 
 ### What if I never run `$ phing feature-finish`?
 
-That's fine. To be honest, I don't run this command much myself. Instead, every now and then I'll do a review of my local repo and clean things up manually. I also have some aliases that I use to help tidy-up my local repos. So again, running `$ phing feature-finish` is a formality. It's only as necessary as you want it to be.
+That's fine. To be honest, I don't run this command much myself. Instead, every now and then I'll do a review of my local repo and clean things up manually. I also have some aliases that I use to help tidy-up my local repos. So again, running `$ phing feature-finish` is a formality. It's as necessary as you want it to be.
