@@ -13,6 +13,8 @@ _From this point on, when building in this branch, the `project_version` is lock
 ### Finishing the RC Release
 
 ```bash
+$ git add --all
+$ git commit -m 'Final commit.'
 $ phing release-rc # While on the release branch.
 ```
 
@@ -35,6 +37,8 @@ _From this point on, when building in this branch, the `project_version` is lock
 ### Finishing the Release
 
 ```bash
+$ git add --all
+$ git commit -m 'Final commit.'
 $ phing release # While on the release branch.
 ```
 
