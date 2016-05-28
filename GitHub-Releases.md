@@ -86,3 +86,9 @@ _In short, running the command a second time against a release branch of the sam
 - It knows how to present you with URLs (when it's done) that lead to the GitHub release pages.
 - It knows how to automatically do the lite variation release also.
 - and a few other things too, seen in responses you receive when performing various tasks.
+
+---
+
+## Referencing [WebSharks Hubflow](https://github.com/websharks/hubflow) Diagram
+
+![](https://camo.githubusercontent.com/9bde6fb64a9542a572e0e2017cbb58d9d2c440ac/687474703a2f2f6e7669652e636f6d2f696d672f6769742d6d6f64656c4032782e706e67)
