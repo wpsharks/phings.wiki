@@ -67,4 +67,4 @@ I like to think of it like this:
 
 - **finished** ... Once I am completely done, I can go back and 'finish' the feature branch; i.e., delete it from my local repo by running `$ phing feature-finish`. It's at this point that I consider myself to be completely done and finished with a feature branch. In fact, it no longer exists at this point, because running `$ phing feature-finish` deletes the branch.
      
-_**Note:** If the project lead didn't like my work, or if there was a discussion and the general consensus is that the work I did is no longer needed and the PR was discarded—feature branch deleted remotely. That's fine too, and in that case I also consider it 'finished', because it's fine for me to run `$ phing feature-finish` and get rid of my local copy of the now defunct feature branch._
+_**Note:** If the project lead didn't like my work, or if there was a discussion and the general consensus is that the work I did is no longer needed and the PR was discarded—feature branch deleted remotely. That's fine too, and in that case I also consider it 'finished', because it's fine for me to run `$ phing feature-finish` and get rid of my local copy._
