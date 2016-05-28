@@ -16,9 +16,9 @@
 
 - `$ phing codex` (should only be used by the project lead or Codex maintainer). This builds a Codex for the project; based on docBlocks.
 
-- `$ phing feature-start` (alias: `$ phing feature`) Can be used to start a new feature branch following the WebSharks Hubflow model. Must start from the `000000-dev` branch when running this command. By default, this command will also open a PR at GitHub for you. If you prefer not to do that, you can do: `$ phing feature-start -D pr=false`. Also, by default, it will prompt you for an issue number to associate with the feature branch. If you'd like to bypass that prompt, do: `$ phing feature-start -D issue=123`, where `123` is the issue number passed via the command-line instead of through a prompt.
+- `$ phing feature-start` (alias: `$ phing feature`) For all project contributors. This can be used to start a new feature branch following the WebSharks Hubflow model. See: https://github.com/websharks/phings/wiki/GitHub-Features
 
-- `$ phing feature-finish` Can be used to finish a feature branch following the WebSharks Hubflow model. You must be on an existing feature branch when calling this command. The current feature branch will be closed if all qualifying factors allow it. Feedback is provided at the command line should there be a problem.
+- `$ phing feature-finish` For all project contributors. This can be used to finish a feature branch following the WebSharks Hubflow model. See: https://github.com/websharks/phings/wiki/GitHub-Features
 
 - `$ phing release` (should only be used by the project lead). This performs a release of the software. See: https://github.com/websharks/phings/wiki/GitHub-Releases
 
