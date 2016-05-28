@@ -61,7 +61,7 @@ So there is a difference between you being 'done' with a feature, and actually '
 
 I like to think of it like this:
 
-- **done** = When I have made the changes, committed them, and pushed them for view; i.e., there is an open PR and it has a green build status. At this point, I will start a new feature branch and work on something else while I'm waiting for the project lead to review my work.
+- **done** = When I have made the changes, committed them, and pushed them for review; i.e., there is an open PR and it has a green build status. At this point, I will start a new feature branch and work on something else while I'm waiting for the project lead to review my work.
 
 - **completely done** ... I am not completely done until the project lead reviews my work and merges it into the official dev branch. When this occurs (if this occurs), I consider myself completely done with the feature branch. Until then, I need to keep a local copy of my feature branch in case I need to pull changes proposed by the project lead, or go back and make more changes to satisfy the project lead after a review.
 
