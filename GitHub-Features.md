@@ -53,9 +53,9 @@ Yes. Running `$ phing feature-start` from the dev branch will start a new featur
 
 ### When am I 'finished' with a feature branch exactly?
 
-I usually work on a single feature branch, and when I'm done, I will work on another one. However, there is a huge difference between me being 'done' and actually 'finishing' a feature branch.
+It's easiest to work on one feature branch at a time, and when you're done, work on another one. However, there is a huge difference between being 'done' and actually 'finishing' a feature branch that I started previously.
 
-You don't need to 'finish' every single feature before you start a new one. It's important to realize that 'finishing' is only a formality. It's not a requirement in our workflow. It's mostly about keeping your local repo clean and tidy; i.e., removing old feature branches that no longer exist at GitHub because they were merged in by the project lead.
+In short, you don't need to 'finish' every single feature before you start a new one. It's important to realize that 'finishing' is only a formality. It's not a requirement in our workflow; i.e., 'finishing' is mostly about keeping your local repo clean and tidy. It's about you removing old feature branches that no longer exist at GitHub because they were merged in by the project lead after a review.
 
 So there is a difference between you being 'done' with a feature, and actually 'finishing' a feature. You can be done with a feature when the work is complete, and then formally 'finish' it once the project lead has reviewed and merged your feature into the official copy of the dev branch.
 
