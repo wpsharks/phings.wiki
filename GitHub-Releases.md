@@ -10,12 +10,23 @@ $ phing full-build-all # When you're ready to begin the build.
 
 _From this point on, when building in this branch, the `project_version` is locked to the feature branch name; i.e., `feature/16xxxx-RC` in the branch name results in `project_version=16xxxx-RC` without fail. This allows you to build and rebuild, without inadvertently deviating from the intended use of this branch; i.e., to prepare an RC release matching the version in the branch name._
 
+A typical workflow might include several iterations of these commands while you are tuning things in and preparing the release...
+
+```bash
+# ... change something in the release/16xxxx-RC branch.
+$ phing full-build-all # Rebuild, w/ version locked onto release branch.
+$ git add --all # Stage changes and commit.
+$ git commit -m 'Tweaking RC release.'
+```
+
 ### Finishing the RC Release
 
 ```bash
-$ git add --all
-$ git commit -m 'Final commit.'
-$ phing release-rc # While on the release branch.
+$ git add --all # Last commit before release; i.e., if any changes exist at this point, commit & push them.
+$ git commit -m 'Finalizing RC release.' # i.e., Final commit before doing the release.
+$ git push # Push changes to the remote.
+
+$ phing release-rc # While on the RC release branch.
 ```
 
 _In short, running the command a second time against a release branch of the same type (i.e., an RC branch) results in the release being finalized. This includes tagging the release, uploading distros to GitHub, etc._
@@ -29,16 +40,28 @@ From an existing RC release branch, type:
 ```bash
 $ git checkout release/16xxxx-RC
 $ phing release # Prepares a new formal release and moves you to that branch.
+# You will now be on branch: feature/%y%m%d (for the current day).
 $ phing full-build-all # When you're ready to begin the build.
 ```
 
 _From this point on, when building in this branch, the `project_version` is locked to the feature branch name; i.e., `feature/16xxxx` in the branch name results in `project_version=16xxxx` without fail. This allows you to build and rebuild, without inadvertently deviating from the intended use of this branch; i.e., to prepare a formal release matching the version in the branch name._
 
+A typical workflow might include several iterations of these commands while you are tuning things in and preparing the release...
+
+```bash
+# ... changed something in the release/16xxxx branch.
+$ phing full-build-all # Rebuild, w/ version locked onto release branch.
+$ git add --all # Stage changes and commit.
+$ git commit -m 'Tweaking release.'
+```
+
 ### Finishing the Release
 
 ```bash
-$ git add --all
-$ git commit -m 'Final commit.'
+$ git add --all # Last commit before release; i.e., if any changes exist at this point, commit & push them.
+$ git commit -m 'Finalizing RC release.' # i.e., Final commit before doing the release.
+$ git push # Push changes to the remote.
+
 $ phing release # While on the release branch.
 ```
 
