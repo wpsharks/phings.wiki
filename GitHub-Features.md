@@ -22,11 +22,11 @@
   - A new branch is created: `feature/123`, based on the latest dev branch.
   - You are moved to that feature branch so work can begin.
 
-  #### Developer tips:
+  #### Developer Tips
 
   By default, this command will also open a PR at GitHub for you. If you prefer not to do that, you can do: `$ phing feature-start -D pr=false`. Also, by default, it will prompt you for an issue number to associate with the feature branch. If you'd like to bypass that prompt, do: `$ phing feature-start -D issue=123`, where `123` is the issue number passed via the command-line instead of through a prompt.
 
-  #### Aliasing this in Git to save keystrokes:
+  #### Aliasing this in Git to Save Keystrokes
 
   ```bash
   $ git config --global alias.fs '!phing feature-start -D'
@@ -65,7 +65,7 @@
   - If that checks out, you are moved back to the dev branch automatically and the dev branch is updated to the latest remote copy so you have a fresh starting point.
   - Your local copy of the `feature/123` branch is deleted to clean things up.
 
-  #### Aliasing this in Git to save keystrokes:
+  #### Aliasing this in Git to Save Keystrokes
 
   ```bash
   $ git config --global alias.ff '!phing feature-finish'
