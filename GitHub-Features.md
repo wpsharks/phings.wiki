@@ -22,7 +22,7 @@
   - A new branch is created: `feature/123`, based on the latest dev branch.
   - You are moved to that feature branch so work can begin.
 
-  ##### Other things worth mentioning about this command:
+  ##### Developer tips:
 
   By default, this command will also open a PR at GitHub for you. If you prefer not to do that, you can do: `$ phing feature-start -D pr=false`. Also, by default, it will prompt you for an issue number to associate with the feature branch. If you'd like to bypass that prompt, do: `$ phing feature-start -D issue=123`, where `123` is the issue number passed via the command-line instead of through a prompt.
 
