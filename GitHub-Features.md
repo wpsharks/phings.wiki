@@ -47,24 +47,24 @@
 
 ## Feature FAQs
 
-- Can I start multiple feature branches and finish them later?
+### Can I start multiple feature branches and finish them later?
 
-  - Yes. Running `$ phing feature-start` from the dev branch will start a new feature, even if you already have other pending features that you're working on simultaneously. You can simply switch from one branch to another and work on multiple issues that way if you'd like.
+Yes. Running `$ phing feature-start` from the dev branch will start a new feature, even if you already have other pending features that you're working on simultaneously. You can simply switch from one branch to another and work on multiple issues that way if you'd like. There's nothing in the Phing software that prevents you from doing this, or would ever be impacted by you starting multiples features.
 
-- When am I 'finished' with a feature branch exactly?
+### When am I 'finished' with a feature branch exactly?
 
-  - It's usually easier to work on a single feature branch, and when you're done, you can work on another one. However, there is a huge difference between being 'done' and actually 'finishing' a feature branch.
+It's usually easier to work on a single feature branch, and when you're done, you can work on another one. However, there is a huge difference between being 'done' and actually 'finishing' a feature branch.
 
-    You don't need to 'finish' every single feature before you start a new one. It's important to realize that 'finishing' is only a formality. It's not a requirement in our workflow. It's mostly about keeping your local repo clean and tidy; i.e., removing old feature branches that no longer exist at GitHub because they were merged in by the project lead.
+You don't need to 'finish' every single feature before you start a new one. It's important to realize that 'finishing' is only a formality. It's not a requirement in our workflow. It's mostly about keeping your local repo clean and tidy; i.e., removing old feature branches that no longer exist at GitHub because they were merged in by the project lead.
 
-    So there is a difference between you being 'done' with a feature, and actually 'finishing' a feature. You can be done with a feature when the work is complete, and then formally 'finish' it once the project lead has reviewed and merged your feature into the official copy of the dev branch.
+So there is a difference between you being 'done' with a feature, and actually 'finishing' a feature. You can be done with a feature when the work is complete, and then formally 'finish' it once the project lead has reviewed and merged your feature into the official copy of the dev branch.
 
-    I like to think of it like this:
+I like to think of it like this:
 
-    - **done** = When I have made the changes, committed them, and pushed them for view; i.e., there is an open PR and it has a green build status. At this point, I will start a new feature branch and work on something else while I'm waiting for the project lead to review my work.
+- **done** = When I have made the changes, committed them, and pushed them for view; i.e., there is an open PR and it has a green build status. At this point, I will start a new feature branch and work on something else while I'm waiting for the project lead to review my work.
 
-    - **completely done** ... I am not completely done until the project lead reviews my work and merges it into the official dev branch. When this occurs (if this occurs), I consider myself completely done with the feature branch. Until then, I need to keep a local copy of my feature branch in case I need to pull changes proposed by the project lead, or go back and make more changes to satisfy the project lead after a review.
+- **completely done** ... I am not completely done until the project lead reviews my work and merges it into the official dev branch. When this occurs (if this occurs), I consider myself completely done with the feature branch. Until then, I need to keep a local copy of my feature branch in case I need to pull changes proposed by the project lead, or go back and make more changes to satisfy the project lead after a review.
 
-    - **finished** ... Once I am completely done, I can go back and 'finish' the feature branch; i.e., delete it from my local repo by running `$ phing feature-finish`. It's at this point that I consider myself to be completely done and finished with a feature branch. In fact, it no longer exists at this point.
+- **finished** ... Once I am completely done, I can go back and 'finish' the feature branch; i.e., delete it from my local repo by running `$ phing feature-finish`. It's at this point that I consider myself to be completely done and finished with a feature branch. In fact, it no longer exists at this point.
      
-      _**Note:** If the project lead didn't like my work, or if there was a discussion and the general consensus is that the work I did is no longer needed and the PR was discarded—feature branch deleted remotely. That's fine too, and in that case I also consider it 'finished', because it's fine for me to run `$ phing feature-finish` and get rid of my local copy of the now defunct feature branch._
+_**Note:** If the project lead didn't like my work, or if there was a discussion and the general consensus is that the work I did is no longer needed and the PR was discarded—feature branch deleted remotely. That's fine too, and in that case I also consider it 'finished', because it's fine for me to run `$ phing feature-finish` and get rid of my local copy of the now defunct feature branch._
