@@ -1,11 +1,70 @@
 ## GitHub Feature Branches
 
+### Working on a GitHub Issue
+
 - `$ phing feature-start` (alias: `$ phing feature`) Can be used to start a new feature branch following the WebSharks Hubflow model. Must start from the `000000-dev` branch when running this command. By default, this command will also open a PR at GitHub for you. If you prefer not to do that, you can do: `$ phing feature-start -D pr=false`. Also, by default, it will prompt you for an issue number to associate with the feature branch. If you'd like to bypass that prompt, do: `$ phing feature-start -D issue=123`, where `123` is the issue number passed via the command-line instead of through a prompt.
 
+  #### Example Feature Start
+
+  ```bash
+  $ git checkout 000000-dev
+  $ phing feature-start # Then enter the issue number when prompted: 123
+  ```
+
+  ##### This accomplishes the following:
+
+  - Validations occur first. Must be on dev branch, and it must be clean, etc, etc.
+  - Then, the latest dev branch is pulled from the remote so you're starting from an up-to-date copy.
+  - A new branch is created, based on the latest dev branch: `feature/123`
+  - You are moved to that branch so work can begin.
+
+---
+
+### Finishing a GitHub Issue
+
 - `$ phing feature-finish` Can be used to finish a feature branch following the WebSharks Hubflow model. You must be on an existing feature branch when calling this command. The current feature branch will be deleted if all qualifying factors allow it, and you'll be moved back to the dev branch, with all latest changes merged in. Feedback is provided at the command line should there be a problem.
+
+  #### Example Feature Finish
+
+  When you're done making commits, and all of your work has been pushed, reviewed, and merged into the dev branch by the project lead, you are now ready to finish the feature branch and remove it.
+
+  ```bash
+  $ git checkout feature/123
+  $ phing feature-finish
+  ```
+
+  ##### This accomplishes the following:
+
+  - Validations occur first. The feature branch must not exist remotely, etc, etc.
+  - If that checks out, you are moved back to the dev branch automatically and the dev branch is updated to the latest remote copy so you can start a new feature branch if you'd like.
+  - The `feature/123` branch is deleted to clean things up.
 
 ---
 
 ## Requirements
 
 - You need to have Git and you need to have the [Hub](https://github.com/github/hub) tool installed already.
+
+## Feature FAQs
+
+- Can I start multiple feature branches and finish them later?
+
+  - Yes. Running `$ phing feature-start` from the dev branch will start a new feature, even if you already have other pending features that you're working on simultaneously. You can simply switch from one branch to another and work on multiple issues that way if you'd like.
+
+- When am I 'finished' with a feature branch exactly?
+
+  - It's usually easier to work on a single feature branch, and when you're done, you can work on another one. However, there is a huge difference between being 'done' and actually 'finishing' a feature branch.
+
+    You don't need to 'finish' every single feature before you start a new one. It's important to realize that 'finishing' is only a formality. It's not a requirement in our workflow. It's mostly about keeping your local repo clean and tidy; i.e., removing old feature branches that no longer exist at GitHub because they were merged in by the project lead.
+
+    So there is a difference between you being 'done' with a feature, and actually 'finishing' a feature. You can be done with a feature when the work is complete, and then formally 'finish' it once the project lead has reviewed and merged your feature into the official copy of the dev branch.
+
+    I like to think of it like this:
+
+    - **done** = When I have made the changes, committed them, and pushed them for view; i.e., there is an open PR and it has a green build status. At this point, I will start a new feature branch and work on something else while I'm waiting for the project lead to review my work.
+
+    - **completely done** ... I am not completely done until the project lead reviews my work and merges it into the official dev branch. When this occurs (if this occurs), I consider myself completely done with the feature branch. Until then, I need to keep a local copy of my feature branch in case I need to pull changes proposed by the project lead, or go back and make more changes to satisfy the project lead after a review.
+
+    - **finished** ... Once I am completely done, I can go back and 'finish' the feature branch; i.e., delete it from my local repo by running `$ phing feature-finish`. It's at this point that I consider myself to be completely done and finished with a feature branch. In fact, it no longer exists at this point.
+     
+      _**Note:** If the project lead didn't like my work, or if there was a discussion and the general consensus is that the work I did is no longer needed and the PR was discarded—feature branch deleted remotely. That's fine too, and in that case I also consider it 'finished', because it's fine for me to run `$ phing feature-finish` and get rid of my local copy of the now defunct feature branch._
