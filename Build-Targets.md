@@ -4,7 +4,7 @@
 
 - `$ phing build-lite` (can be used by all project contributors). This runs all build-related routines (for the lite variation), except for `i18n-pots.xml` and `version-tokens.xml` that would normally run in the base directory when doing a full build. _**Note:** This builds only the lite variation._
 
-- `$ phing full-build` (should only be used by the project lead). This runs all build-related routines (including `i18n-pots.xml` and `version-tokens.xml` in the base directory). _**Note:** This does not build the lite variation._
+- `$ phing full-build` (should only be used by the project lead). This runs all build-related routines (including `i18n-pots.xml` and `version-tokens.xml` in the base directory).
 
 - `$ phing full-build-lite` (should only be used by the project lead). This runs all build-related routines (including `i18n-pots.xml` and `version-tokens.xml` in the base directory) for the lite variation. _**Note:** This builds only the lite variation._
 
