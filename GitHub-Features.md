@@ -14,7 +14,7 @@
   ##### This accomplishes the following:
 
   - Validations occur first. Must be on dev branch, and it must be clean, etc, etc.
-  - Then, the latest dev branch is pulled from the remote so you're starting from an up-to-date copy.
+  - Then, the latest dev branch is pulled from the remote so you're starting fresh.
   - A new branch is created: `feature/123`, based on the latest dev branch.
   - You are moved to that feature branch so work can begin.
 
