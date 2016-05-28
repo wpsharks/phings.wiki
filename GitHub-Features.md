@@ -68,7 +68,7 @@
   #### Aliasing this in Git to save keystrokes:
 
   ```bash
-  $ git config --global alias.ff '!phing feature-finish -D'
+  $ git config --global alias.ff '!phing feature-finish'
   ```
 
   ```bash
