@@ -2,13 +2,14 @@
 
 ### Working on a GitHub Issue
 
-- `$ phing feature-start` (alias: `$ phing feature`) Can be used to start a new feature branch following the WebSharks Hubflow model. Must start from the `000000-dev` branch when running this command. By default, this command will also open a PR at GitHub for you. If you prefer not to do that, you can do: `$ phing feature-start -D pr=false`. Also, by default, it will prompt you for an issue number to associate with the feature branch. If you'd like to bypass that prompt, do: `$ phing feature-start -D issue=123`, where `123` is the issue number passed via the command-line instead of through a prompt.
+- `$ phing feature-start` (alias: `$ phing feature`) Can be used to start a new feature branch following the WebSharks Hubflow model. You must start from the `000000-dev` branch when running this command.
 
   #### Example Feature Start
 
   ```bash
   $ git checkout 000000-dev
   $ phing feature-start # Then enter the issue number when prompted: 123
+  # Shorter alias: phing feature
   ```
 
   ##### This accomplishes the following:
@@ -17,6 +18,10 @@
   - Then, the latest dev branch is pulled from the remote so you're starting fresh.
   - A new branch is created: `feature/123`, based on the latest dev branch.
   - You are moved to that feature branch so work can begin.
+
+  #### Other things worth mentioning about this command:
+
+  By default, this command will also open a PR at GitHub for you. If you prefer not to do that, you can do: `$ phing feature-start -D pr=false`. Also, by default, it will prompt you for an issue number to associate with the feature branch. If you'd like to bypass that prompt, do: `$ phing feature-start -D issue=123`, where `123` is the issue number passed via the command-line instead of through a prompt.
 
 ---
 
