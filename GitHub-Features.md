@@ -49,7 +49,7 @@
 
 ### Can I start multiple feature branches and finish them later?
 
-Yes. Running `$ phing feature-start` from the dev branch will start a new feature, even if you already have other pending features that you're working on simultaneously. You can simply switch from one branch to another and work on multiple issues that way if you'd like. There's nothing in the Phing software that prevents you from doing this, or would ever be impacted by you starting multiples features.
+Yes. Running `$ phing feature-start` from the dev branch will start a new feature, even if you already have other pending features that you're working on simultaneously. You can simply switch from one branch to another and work on multiple issues that way if you'd like. There's nothing in the software that prevents you from doing this.
 
 ### When am I 'finished' with a feature branch exactly?
 
