@@ -93,8 +93,8 @@ I am beginning to prefer the version format `%y%m%d.%now` instead of just `%y%m%
 - It knows how to collect the changelog entries and attach those to your GitHub release.
 - It knows how to flag an RC release on GitHub as a pre-release automatically.
 - It knows that a Pro release should always be posted as a Draft only and not made public.
-- It knows how to present you with URLs (when it's done) that lead to the GitHub release pages.
 - It knows how to automatically do the lite variation release also.
+- It knows how to present you with URLs (when it's done) that lead to the GitHub release(s).
 - and a few other things too, seen in responses you receive when performing various tasks.
 
 ---
