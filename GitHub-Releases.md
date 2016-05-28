@@ -79,6 +79,12 @@ _In short, running the command a second time against a release branch of the sam
 
 ---
 
+### Version Format Tip
+
+I am beginning to prefer the version format `%y%m%d.%now` instead of just `%y%m%d`. This makes it far easier to do multiple releases in the same day, and used in conjunction with these new release tools, it works very well. If you'd like to migrate from `%y%m%d` to `%y%m%d.%now`, change the string in your `.build.props` file and the release tools will automatically use that new format. Note that `%now` represents the number of seconds in the current day.
+
+---
+
 ### What does Phing save me from doing manually?
 
 - It knows how to create `release/` branches.
