@@ -89,7 +89,7 @@ I am beginning to prefer the version format `%y%m%d.%now` instead of just `%y%m%
 
 - It knows how to create `release/` branches.
 - It knows how to create annotated git release tags for you.
-- It knows how to upload the `.zip`, `.tar.gz`, and a possible `.phar` file to GitHub for you.
+- It knows how to upload the `.zip`, `.tar.gz`, and a possible `.phar` file to GitHub.
 - It knows how to collect the changelog entries and attach those to your GitHub release.
 - It knows how to flag an RC release on GitHub as a pre-release automatically.
 - It knows that a Pro release should always be posted as a Draft only and not made public.
