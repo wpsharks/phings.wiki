@@ -9,7 +9,6 @@
   ```bash
   $ git checkout 000000-dev
   $ phing feature-start # Then enter the issue number when prompted: 123
-  # Shorter alias: phing feature
   ```
 
   ##### This accomplishes the following:
