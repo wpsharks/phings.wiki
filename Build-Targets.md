@@ -1,3 +1,5 @@
+#### All possible build targets:
+
 - `$ phing` or `$ phing build` (default, can be used by all project contributors). This runs all build-related routines, except for `i18n-pots.xml` and `version-tokens.xml` that would normally run in the base directory when doing a full build. _**Note:** A change occurred with this build target. It no longer builds the lite variation automatically._
 
 - `$ phing build-lite` (can be used by all project contributors). This runs all build-related routines (for the lite variation), except for `i18n-pots.xml` and `version-tokens.xml` that would normally run in the base directory when doing a full build. _**Note:** This builds only the lite variation._
