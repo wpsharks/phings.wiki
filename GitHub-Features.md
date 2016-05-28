@@ -2,7 +2,7 @@
 
 ### Working on a GitHub Issue
 
-- `$ phing feature-start` (alias: `$ phing feature`) Can be used to start a new feature branch following the WebSharks Hubflow model. You must start from the `000000-dev` branch when running this command.
+- `$ phing feature-start` (alias: `$ phing feature`) Can be used to start a new feature branch following the [WebSharks Hubflow](https://github.com/websharks/hubflow) model. You must start from the `000000-dev` branch when running this command.
 
   #### Example Feature Start
 
