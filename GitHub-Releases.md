@@ -25,7 +25,7 @@ $ git add --all # Stage changes and commit.
 $ git commit -m 'Tweaking RC release.'
 ```
 
-#### Finishing the RC Release
+#### Finishing the Release Candidate
 
 ```bash
 $ git add --all # Last commit before release; i.e., if any changes exist at this point, commit & push them.
