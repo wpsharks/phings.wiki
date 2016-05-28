@@ -1,5 +1,9 @@
 ## GitHub Feature Branches
 
+### Requirements
+
+- You need to have Git and you need to have the [Hub](https://github.com/github/hub) tool installed already.
+
 ### Working on a GitHub Issue
 
 - `$ phing feature-start` (alias: `$ phing feature`) Can be used to start a new feature branch following the [WebSharks Hubflow](https://github.com/websharks/hubflow) model. You must start from the `000000-dev` branch when running this command.
@@ -44,10 +48,6 @@
   - Your local copy of the `feature/123` branch is deleted to clean things up.
 
 ---
-
-## Requirements
-
-- You need to have Git and you need to have the [Hub](https://github.com/github/hub) tool installed already.
 
 ## Feature FAQs
 
