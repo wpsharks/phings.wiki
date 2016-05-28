@@ -41,7 +41,7 @@
 
   - Validations occur first. The feature branch must not exist remotely, etc, etc.
   - If that checks out, you are moved back to the dev branch automatically and the dev branch is updated to the latest remote copy so you have a fresh starting point.
-  - The `feature/123` branch is deleted to clean things up.
+  - Your local copy of the `feature/123` branch is deleted to clean things up.
 
 ---
 
