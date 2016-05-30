@@ -29,6 +29,12 @@
 - `$ phing release` See: https://github.com/websharks/phings/wiki/GitHub-Releases
 - `$ phing release-rc` See: https://github.com/websharks/phings/wiki/GitHub-Releases
 
+_See also: <https://github.com/websharks/phings/wiki/AWS-Uploads>_
+
+#### Bleeding Edge Targets
+
+- `$ phing update-bleeding-edge` See: https://github.com/websharks/phings/wiki/AWS-Uploads
+
 #### Codex-Related Targets
 
 - `$ phing codex` Builds a Codex for the project; based on docBlocks.
