@@ -33,7 +33,7 @@ _See also: <https://github.com/websharks/phings/wiki/AWS-Uploads>_
 
 #### Bleeding Edge Targets
 
-- `$ phing update-bleeding-edge` See: https://github.com/websharks/phings/wiki/AWS-Uploads
+- `$ phing update-bleeding-edge` See: [comments here](https://github.com/websharks/phings/wiki/AWS-Uploads#using--phing-update-bleeding-edge).
 
 #### Codex-Related Targets
 
