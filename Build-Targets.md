@@ -2,9 +2,9 @@
 
 #### Build-Related Targets
 
-- `$ phing` or `$ phing build` (default). This runs all build-related routines, except for `i18n-pots.xml`. Another difference is that `version-tokens.xml` that would normally run in the base directory when doing a full build, is excluded, and instead `version-tokens.xml` runs in the `~.build` directory only, which means that it only impacts the final zip distro for testing purposes. Note also that `version-tokens.xml` will force a version bump using `%y%m%m.%now` notation. This is helpful when testing the zip file, as it always forces a version change from one build to the next.
+- `$ phing` or `$ phing build` (default). This runs all build-related routines, except for `i18n-pots.xml`. Another difference is that `version-tokens.xml` that would normally run in the base directory when doing a full build, is excluded, and instead `version-tokens.xml` runs in the `~.build` directory only, which means that it only impacts the final zip distro for testing purposes. Note also that `version-tokens.xml` will force a version bump using `%y%m%d.%now` notation; i.e., it forces a version change (in the zip file) from one build to the next.
 
-- `$ phing build-lite` The same as `$ phing` (aka: `$ phing build`), but this covers the lite variation.
+- `$ phing build-lite` Same `$ phing build`, but for lite variation.
 
 - `$ phing build-all` This is a shortcut for `$ phing build` and `$ phing build-lite` together.
 
