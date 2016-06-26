@@ -7,7 +7,7 @@ $ phing -D name=value
 $ phing -D name1=value1 -D name2='value2'
 ```
 
-## All Valid Flags in `websharks/phings`
+## Available Flags in `websharks/phings`
 
 ### Feature-Related Flags
 
