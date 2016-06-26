@@ -11,7 +11,7 @@ $ phing -D name1=value1 -D name2='value2'
 
 ### Feature-Related Flags
 
-- **`issue`** Can be used to bypass the prompt for an issue number when starting a new feature branch.
+- **`issue`** Can be used to bypass the prompt for an issue number.
 
   ```bash
   $ phing feature -D issue=123
