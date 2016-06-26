@@ -1,0 +1,39 @@
+## Phing Examples
+
+In Phing, command-line flags (or properties) can be set using the `-D` option.
+
+```bash
+$ phing -D name=value
+$ phing -D name1=value1 -D name2='value2'
+```
+
+## All Valid Flags in `websharks/phings`
+
+### Feature-Related Flags
+
+- **`issue`** Can be used to bypass the prompt for an issue number when starting a new feature branch.
+
+  ```bash
+  $ phing feature -D issue=123
+  ```
+
+### Release-Related Flags
+
+- **`slack-enable`** Can be used to disable Slack notifications.
+
+  ```bash
+  $ phing release -D slack-enable=false
+  ```
+
+- **`slack-channel`** Can be used to force Slack notifications into a specific channel. This can be helpful when running tests with the Phing build system; i.e., you can create a private group that only you can see.
+
+  ```bash
+  $ phing release -D slack-channel='#my-sandbox'
+  # Don't forget the hash symbol and don't forget the quotes.
+  ```
+
+### Other Flags
+
+- **`action`** Not currently exposed by any public targets.
+- **`type`** Not currently exposed by any public targets.
+
