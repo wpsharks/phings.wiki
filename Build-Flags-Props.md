@@ -37,8 +37,6 @@ $ phing -D name1=value1 -D name2='value2'
 - **`action`** Not currently exposed by any public targets.
 - **`type`** Not currently exposed by any public targets.
 
----
-
 ## Build Properties
 
 Aside from the flags we expose, you can also override any Phing property that's normally defined in `.build.props`, using the same `-D` option at the command-line. For a list of all possible build properties, see: [example.props](https://github.com/websharks/phings/blob/master/src/psr4/example.props).
