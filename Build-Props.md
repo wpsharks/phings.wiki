@@ -54,7 +54,7 @@ project_wp_sharks_core_tested_up_to_version             = xxxxxx.xxxx
 
 ### Building the Lite Variation of a Pro Project
 
-Defining any of these properties implies that you _do_ want to build a lite variation. Also, when you define any of these properties you must define all of them. _**Note:** You should always remove a 'Pro' suffix from the lite variation as seen below._
+Defining any of these properties implies that you _do_ want to build a lite variation. Also, when you define any of these properties you must define all of them. _**Note:** You should always remove a 'pro' suffix from the lite variation as seen below._
 
 ```ini
 project_lite_title               = My Project
