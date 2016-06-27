@@ -41,7 +41,7 @@ _**Why Special?** Because these are intended for command-line use only._
 
 ## Overwrite Build Properties
 
-In addition to special properties listed above, you can also overwrite any property that's normally defined in `.build.props`, using the same `-D` option at the command-line. For a list of all possible build properties, see: [example.props](https://github.com/websharks/phings/blob/master/src/psr4/example.props).
+In addition to the special properties listed above, you can also overwrite any property that's normally defined in `.build.props`, using the same `-D` option at the command-line. For a list of all possible build properties, see: [example.props](https://github.com/websharks/phings/blob/master/src/psr4/example.props).
 
 ```bash
 $ phing build -D project_version=16xxxx
