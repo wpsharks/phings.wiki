@@ -132,3 +132,5 @@ Subtargets:
  build-lite
  ...
 ```
+
+For more information about targets, see: [Build Targets](https://github.com/websharks/phings/wiki/Build-Targets)
