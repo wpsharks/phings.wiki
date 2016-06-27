@@ -1,15 +1,17 @@
 ## Phing Examples
 
-In Phing, command-line flags (or properties) can be set using the `-D` option.
+In Phing, properties can be set at the command-line using the `-D` option.
 
 ```bash
 $ phing -D name=value
 $ phing -D name1=value1 -D name2='value2'
 ```
 
-## Available Flags in `websharks/phings`
+## Special Properties in `websharks/phings`
 
-### Feature-Related Flags
+_These are special because they are intended for command-line use only._
+
+### Feature-Related Properties
 
 - **`issue`** Can be used to bypass the prompt for an issue number.
 
@@ -17,7 +19,7 @@ $ phing -D name1=value1 -D name2='value2'
   $ phing feature -D issue=123
   ```
 
-### Release-Related Flags
+### Release-Related Properties
 
 - **`slack-enable`** Can be used to disable Slack notifications.
 
@@ -32,14 +34,14 @@ $ phing -D name1=value1 -D name2='value2'
   # Don't forget the hash symbol and don't forget the quotes.
   ```
 
-### Other/Misc. Flags
+### Other/Misc. Properties
 
 - ~~**`action`** Not currently exposed by any public targets.~~
 - ~~**`type`** Not currently exposed by any public targets.~~
 
 ## Overwrite Build Properties
 
-Aside from the flags we expose, you can also overwrite any Phing property that's normally defined in `.build.props`, using the same `-D` option at the command-line. For a list of all possible build properties, see: [example.props](https://github.com/websharks/phings/blob/master/src/psr4/example.props).
+In addition to special properties listed above, you can also overwrite any property that's normally defined in `.build.props`, using the same `-D` option at the command-line. For a list of all possible build properties, see: [example.props](https://github.com/websharks/phings/blob/master/src/psr4/example.props).
 
 ```bash
 $ phing build -D project_version=16xxxx
