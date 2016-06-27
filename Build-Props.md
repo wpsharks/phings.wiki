@@ -13,7 +13,7 @@ $ phing -D name1=value1 -D name2='value2'
 
 ## Command-Line Properties in `websharks/phings`
 
-_**Why Special?** Because these are intended for command-line use only._
+_**Note:** These are special because they're intended for command-line use only._
 
 ### Feature-Related Command-Line Properties
 
