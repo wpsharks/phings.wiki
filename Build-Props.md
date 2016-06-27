@@ -9,7 +9,7 @@ $ phing -D name1=value1 -D name2='value2'
 
 ## Special Properties in `websharks/phings`
 
-_These are special because they are intended for command-line use only._
+_**Why Special?** Because these are intended for command-line use only._
 
 ### Feature-Related Properties
 
