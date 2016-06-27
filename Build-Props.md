@@ -53,10 +53,19 @@ $ phing build -D project_version=16xxxx
 
 ## Other Phing Command-Line Options
 
-In addition, Phing itself provides a number of [command-line options](https://www.phing.info/docs/stable/hlhtml/index.html#sec.commandlineargs).
-
-For example, the following command-line option allows you to see a list of all available targets.
+In addition, Phing itself provides a number of [command-line options](https://www.phing.info/docs/stable/hlhtml/index.html#sec.commandlineargs). For example, the following command-line option allows you to see a list of all available targets.
 
 ```bash
 $ phing -l
+
+Default target:
+-------------------------------------------------------------------------------
+ build
+
+Subtargets:
+-------------------------------------------------------------------------------
+ build
+ build-all
+ build-lite
+ ...
 ```
