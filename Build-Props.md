@@ -1,6 +1,6 @@
 ## Project-Specific Properties
 
-All project-specific properties should be added to a `.build.props` file in the root of your GitHub repo. Please see: [example.props](https://github.com/websharks/phings/blob/master/src/psr4/example.props) for a list of all project-specific build properties.
+All project-specific properties should be added to a `.build.props` file in the root of your GitHub repo. Please see: [example.props](https://github.com/websharks/phings/blob/master/src/psr4/example.props) (with comments) for a list of all project-specific build properties.
 
 ### Minimum Required Project-Specific Properties
 
