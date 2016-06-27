@@ -8,19 +8,19 @@ All project-specific properties should be added to a `.build.props` file in the 
 # The title of your project.
 project_title                    = My Project Pro
 
-# Project owner should match the GitHub repo owner.
+# Should match the GitHub repo owner.
 project_owner                    = websharks
 
-# Project slug should match the GitHub repo slug.
+# Should match the GitHub repo slug.
 project_slug                     = my-project-pro
 
 # Project text domain for i18n POT generation.
 # In most cases you should exclude the `-pro` suffix here.
 project_text_domain              = my-project
 
-# Project root namespace. Should always start with WebSharks\\
-# Important: If your project is NOT open-source, or if your project may (at any point in the future) offer
-# a lite variation where the original project becomes a 'pro' version, you should add \\Pro to your project's
+# Project namespace. Should always start with WebSharks\\
+# Important: If your project is NOT open-source, or your project may (at any point in the future) offer
+# a lite variation — where the original project becomes a 'pro' version; you should add \\Pro to your project's
 # PHP namespace (right from the start) and declare it that way in the .build.props file.
 # If in doubt, add the \\Pro suffix. Most projects should start with a \\Pro namespace.
 project_namespace                = WebSharks\\My\\Project\\Pro
@@ -36,8 +36,20 @@ project_version                  = %y%m%d.%now
 project_php_required_version     = 7.0.4
 
 # Latest version of PHP you've tested against.
-# Existing property ${php.version} = current version of PHP you're running.
+# ${php.version} = The version of PHP you run the build with.
 project_php_tested_up_to_version = ${php.version}
+
+# Required only if your project is a WP theme or plugin.
+# Defining any of these properties implies that your project is a WP theme/plugin.
+# Likewise, excluding both of these properties implies that your project is not a WP theme/plugin.
+project_wp_required_version                             = x.x.x
+project_wp_tested_up_to_version                         = x.x-alpha
+
+# Required only if your project is built on top of the WP Sharks Core.
+# Defining any of these properties implies that your project is built on the WP Sharks Core.
+# Likewise, excluding both of these properties implies that your project is not built on the WP Sharks Core.
+project_wp_sharks_core_required_version                 = xxxxxx.xxxx
+project_wp_sharks_core_tested_up_to_version             = xxxxxx.xxxx
 ```
 
 ### Building the Lite Variation of a Pro Project
