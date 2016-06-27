@@ -20,6 +20,10 @@ project_text_domain              = my-project
 
 # Project root namespace. Should always start with WebSharks\\
 project_namespace                = WebSharks\\My\\Project\\Pro
+# ↑ Important: If your project is NOT open-source, or if your project may (at any point in the future) offer
+# a lite variation where the original project becomes a 'pro' version, you should add \\Pro to your project's
+# PHP namespace (right from the start) and declare it that way in the .build.props file.
+# If in doubt, add the \\Pro suffix. Most projects should start with a \\Pro namespace.
 
 # This is a concatenation of all sub-namespace names, minus the \\ slashes.
 project_sub_namespace            = MyProjectPro
@@ -35,8 +39,6 @@ project_php_required_version     = 7.0.4
 # Existing property ${php.version} = current version of PHP you're running.
 project_php_tested_up_to_version = ${php.version}
 ```
-
-**↑ Important:** If your project is NOT open-source, or if your project may (at any point in the future) offer a lite variation where the original project becomes a 'pro' version, you should add `\\Pro` to your project's PHP namespace (right from the start) and declare it that way in the `.build.props` file. If in doubt, add the `\\Pro` suffix. Most projects should start with a `\\Pro` namespace.
 
 ### Building the Lite Variation of a Pro Project
 
