@@ -6,50 +6,50 @@ All project-specific properties should be added to a `.build.props` file in the 
 
 ```ini
 # The title of your project.
-project_title                    = My Project Pro
+project_title                                       = My Project Pro
 
 # Should match the GitHub repo owner.
-project_owner                    = websharks
+project_owner                                       = websharks
 
 # Should match the GitHub repo slug.
-project_slug                     = my-project-pro
+project_slug                                        = my-project-pro
 
 # Project text domain for i18n POT generation.
 # In most cases you should exclude the `-pro` suffix here.
-project_text_domain              = my-project
+project_text_domain                                 = my-project
 
 # Project namespace. Should always start with WebSharks\\
 # Important: If your project is NOT open-source, or your project may (at any point in the future) offer
 # a lite variation — where the original project becomes a 'pro' version; you should add \\Pro to your project's
 # PHP namespace (right from the start) and declare it that way in the .build.props file.
 # If in doubt, add the \\Pro suffix. Most projects should start with a \\Pro namespace.
-project_namespace                = WebSharks\\My\\Project\\Pro
+project_namespace                                   = WebSharks\\My\\Project\\Pro
 
 # This is a concatenation of all sub-namespace names, minus the \\ slashes.
-project_sub_namespace            = MyProjectPro
+project_sub_namespace                               = MyProjectPro
 
 # This can be a hard-coded version or you can make it dynamic using replacement codes.
 # %y, %m, %d = year, month, day. %now = number of seconds into the current day.
-project_version                  = %y%m%d.%now
+project_version                                     = %y%m%d.%now
 
 # PHP version required to run your project.
-project_php_required_version     = 7.0.4
+project_php_required_version                        = 7.0.4
 
 # Latest version of PHP you've tested against.
 # ${php.version} = The version of PHP you run the build with.
-project_php_tested_up_to_version = ${php.version}
+project_php_tested_up_to_version                    = ${php.version}
 
 # Required only if your project is a WP theme or plugin.
 # Defining any of these properties implies that your project is a WP theme/plugin.
 # Likewise, excluding both of these properties implies that your project is not a WP theme/plugin.
-project_wp_required_version                             = x.x.x
-project_wp_tested_up_to_version                         = x.x-alpha
+project_wp_required_version                         = x.x.x
+project_wp_tested_up_to_version                     = x.x-alpha
 
 # Required only if your project is built on top of the WP Sharks Core.
 # Defining any of these properties implies that your project is built on the WP Sharks Core.
 # Likewise, excluding both of these properties implies that your project is not built on the WP Sharks Core.
-project_wp_sharks_core_required_version                 = xxxxxx.xxxx
-project_wp_sharks_core_tested_up_to_version             = xxxxxx.xxxx
+project_wp_sharks_core_required_version             = xxxxxx.xxxx
+project_wp_sharks_core_tested_up_to_version         = xxxxxx.xxxx
 ```
 
 ### Building the Lite Variation of a Pro Project
@@ -57,12 +57,12 @@ project_wp_sharks_core_tested_up_to_version             = xxxxxx.xxxx
 Defining any of these properties implies that you _do_ want to build a lite variation. Also, when you define any of these properties you must define all of them. _**Note:** You should always remove a 'pro' suffix from the lite variation as seen below._
 
 ```ini
-project_lite_title               = My Project
-project_lite_slug                = my-project
-project_lite_text_domain         = my-project
+project_lite_title                                  = My Project
+project_lite_slug                                   = my-project
+project_lite_text_domain                            = my-project
 
-project_lite_namespace           = WebSharks\\My\\Project
-project_lite_sub_namespace       = MyProject
+project_lite_namespace                              = WebSharks\\My\\Project
+project_lite_sub_namespace                          = MyProject
 ```
 
 ## Command-Line Properties (How-To)
