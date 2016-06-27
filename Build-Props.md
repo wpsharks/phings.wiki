@@ -27,7 +27,7 @@ _**Why Special?** Because these are intended for command-line use only._
   $ phing release -D slack-enable=false
   ```
 
-- **`slack-channel`** Can be used to force Slack notifications into a specific channel. This can be helpful when running tests with the Phing build system; i.e., you can create a private group that only you can see.
+- **`slack-channel`** Can be used to force Slack notifications into a specific channel. This can be helpful when running tests with the Phing build system; i.e., you can create a private group that only you can see, and send notifications there temporarily.
 
   ```bash
   $ phing release -D slack-channel='#my-sandbox'
