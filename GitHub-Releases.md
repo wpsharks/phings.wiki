@@ -69,7 +69,7 @@ $ git commit -m 'Tweaking release.'
 
 ```bash
 $ git add --all # Last commit before release; i.e., if any changes exist at this point, commit & push them.
-$ git commit -m 'Finalizing RC release.' # i.e., Final commit before doing the release.
+$ git commit -m 'Finalizing release.' # i.e., Final commit before doing the release.
 $ git push # Push changes to the remote.
 
 $ phing release # While on the release branch.
