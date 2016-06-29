@@ -86,6 +86,12 @@ _**Note:** These are special because they're intended for command-line use only.
   $ phing feature -D issue=123
   ```
 
+= **`pr`** Can be used to disable automatic PR creation when starting a new feature branch.
+
+  ```bash
+  $ phing feature -D issue=123 -D pr=false
+  ```
+
 ### Release-Related Command-Line Properties
 
 - **`slack-enable`** Can be used to disable Slack notifications.
