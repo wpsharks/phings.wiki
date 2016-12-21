@@ -95,7 +95,7 @@
 
   #### Example Feature Finish w/ `force=true` Flag
 
-  _**Note:** This example uses the `force=true` flag, which states that it's OK to continue and finish the feature branch, even if the feature branch still exists at the remote origin. The `force=true` flag also states that a local merge will always occur; i.e., the feature branch will be force merged into the local dev branch, and then the `dev` branch is pushed to the remote origin. When finished, if the feature branch still exists at the remote origin, it is deleted automatically. In short, this allows you to run through the entire process of merging/pushing/finishing a feature branch, bypassing a typical PR merge at GitHub. Doing it locally instead._
+  _**Note:** This example uses the `force=true` flag, which states that it's OK to continue and finish the feature branch, even if the feature branch still exists at the remote origin. The `force=true` flag also states that a local merge will always occur; i.e., your local feature branch will be force merged into your local dev branch with the `--no-ff` flag, and then your local `dev` branch is pushed to the remote origin. When finished, if the feature branch still exists at the remote origin, it is deleted automatically (locally and remotely). In short, this allows you to run through the entire process of merging/pushing/finishing a feature branch, bypassing a typical PR merge at GitHub. Doing it locally instead._
 
   ```bash
   $ git checkout feature/123
