@@ -58,7 +58,7 @@
 
 ---
 
-### Finishing a GitHub Issue
+### Finishing a GitHub Issue (Default/Typical Scenario)
 
 - `$ phing feature-finish` Can be used to finish a feature branch following the WebSharks Hubflow model. You must be on an existing feature branch when calling this command. The current feature branch will be deleted if all qualifying factors allow it, and you'll be moved back to the dev branch, with all the latest changes merged in from the remote origin. Feedback is provided at the command line should there be a problem.
 
@@ -73,7 +73,7 @@
 
   ##### Accomplishes the following:
 
-  - Validations occur first. The feature branch must not exist remotely, etc, etc.
+  - Validations occur first. The feature branch must be clean and it cannot exist remotely, etc, etc.
   - If that checks out, you are moved back to the dev branch automatically and the dev branch is updated to the latest remote copy so you have a fresh starting point.
   - Your local copy of the `feature/123` branch is deleted to clean things up.
 
@@ -86,6 +86,41 @@
   ```bash
   $ git ff # Shorter and sweeter.
   ```
+
+---
+
+### Finishing a GitHub Issue (Forced Merge Alternative)
+
+- `$ phing feature-finish -D force=true` Can be used to finish a feature branch following the WebSharks Hubflow model. You must be on an existing feature branch when calling this command. The current feature branch will be deleted if all qualifying factors allow it, and you'll be moved back to the dev branch, with all the latest changes merged in locally and then pushed to the remote origin. Feedback is provided at the command line should there be a problem.
+
+  #### Example Feature Finish w/ `force=true` Flag
+
+  _**Note:** This example uses the `force=true` flag, which states that it's OK to continue and finish the feature branch, even if the feature branch still exists at the remote origin. The `force=true` flag also states that a local merge will always occur; i.e., the feature branch will be force merged into the local dev branch, and then the `dev` branch is pushed to the remote origin. When finished, if the feature branch still exists at the remote origin, it is deleted automatically. In short, this allows you to run through the entire process of merging/pushing/finishing a feature branch, bypassing a typical PR merge at GitHub. Doing it locally instead._
+
+  ```bash
+  $ git checkout feature/123
+  $ phing feature-finish -D force=true
+  ```
+
+  ##### Accomplishes the following:
+
+  - Validations occur first. The feature branch must be clean, but it _can_ exist remotely.
+  - If everything checks out, you are moved back to the dev branch automatically and the dev branch is updated to the latest remote copy so you have a fresh starting point.
+  - Your local copy of the `feature/123` branch is merged into your local `dev` branch.
+  - Your local `dev` branch is then pushed to the remote origin so that it's up-to-date.
+  - Your local copy of the `feature/123` branch is deleted to clean things up.
+  - The remote copy of the `feature/123` branch is deleted to clean things up.
+
+  #### Aliasing this in Git to Save Keystrokes
+
+  ```bash
+  $ git config --global alias.fff '!f() { phing feature-finish -D force=true; }; f'
+  ```
+
+  ```bash
+  $ git fff # Shorter and sweeter.
+  ```
+
 
 ---
 
@@ -109,7 +144,7 @@ To help clarify the difference between 'done' and 'finished':
 
 - **finished** ... Once I am completely done, I can go back and 'finish' the feature branch; i.e., delete it from my local repo by running `$ phing feature-finish`. It's at this point that I consider myself to be completely done and finished with a feature branch. In fact, it no longer exists at this point, because running `$ phing feature-finish` deletes the branch.
      
-_**Note:** If the project lead didn't like my work, or if there was a discussion and the general consensus is that the work I did is no longer needed and the PR was discarded—feature branch deleted remotely. That's fine too, and in that case I also consider it 'finished', because it's fine for me to run `$ phing feature-finish` and get rid of my local copy._
+_**Note:** If the project lead didn't like my work, or if there was a discussion and the general consensus is that the work I did is no longer needed and the PR was discarded — the feature branch was deleted remotely. That's fine too, and in that case I also consider it 'finished', because it's fine for me to run `$ phing feature-finish` and get rid of my local copy._
 
 ### What if I never run `$ phing feature-finish`?
 
