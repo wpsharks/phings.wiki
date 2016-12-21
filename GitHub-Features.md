@@ -104,7 +104,7 @@
 
   ##### Accomplishes the following:
 
-  - Validations occur first. The feature branch must be clean, but it _can_ exist remotely.
+  - Validations occur first. The feature branch must be clean, and it _CAN_ exist remotely. If it exists remotely, your local copy of the feature branch must be up-to-date with the remote origin.
   - If everything checks out, you are moved back to the dev branch automatically and the dev branch is updated to the latest remote copy so you have a fresh starting point.
   - Your local copy of the `feature/123` branch is merged into your local `dev` branch.
   - Your local `dev` branch is then pushed to the remote origin so that it's up-to-date.
