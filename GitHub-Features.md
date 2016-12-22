@@ -46,7 +46,7 @@
   $ git fs pr=false # Note that -D is already in the alias.
   ```
 
-  #### Event Shorter (Supports Issue Number Only)
+  #### Even Shorter (Supports Issue Number Only)
 
   ```bash
   $ git config --global alias.fs '!f() { phing feature-start -D issue="$1"; }; f'
