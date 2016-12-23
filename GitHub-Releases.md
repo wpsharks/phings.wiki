@@ -85,6 +85,33 @@ I am beginning to prefer the version format `%y%m%d.%now` instead of just `%y%m%
 
 ---
 
+### Changelog Format Tip
+
+Whenever you work on the changelog for an upcoming release, you can use a special replacement code: `$v`. Here is a quick example of a changelog for an upcoming release, where the version is not given, but instead replaced automatically whenever you run `$ phing release` or `$ phing release-rc` and then do a build.
+
+```text
+# $v
+
+- An example changelog entry.
+- Another example changelog entry.
+
+= $v = (this format works also).
+
+- An example changelog entry.
+- Another example changelog entry.
+```
+
+And here is the workflow that can assist you:
+
+```bash
+$ phing release-rc # Or: phing release
+$ phing full-build-all
+```
+
+Upon running `$ phing full-build-all` from a release branch (RC or otherwise) `$v` becomes `vXXXXXX` (whatever the version for that release might be, depending on when you're doing the release.
+
+---
+
 ### What does Phing save me from doing manually?
 
 - It knows how to create `release/` branches.
