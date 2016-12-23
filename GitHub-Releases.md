@@ -110,6 +110,24 @@ $ phing full-build-all
 
 Upon running `$ phing full-build-all` from a release branch (RC or otherwise) `$v` becomes `vXXXXXX` (whatever the version for that release might be, depending on when you're doing the release.
 
+### Another Changelog Tip
+
+If the first line in your `CHANGELOG.md` is the heading for an RC release from the past, that changelog heading is automatically updated when doing another RC or formal release. It doesn't need to contain `$v`, it is simply assumed that the last changelog heading was for a previous RC, which means it should be updated to reflect the version of your formal release, or of a subsequent RC release.
+
+```text
+# vXXXXXX-RC
+
+- An example changelog entry.
+- Another example changelog entry.
+
+= vXXXXXX-RC = (this format works also).
+
+- An example changelog entry.
+- Another example changelog entry.
+```
+
+Upon running `$ phing full-build-all` from a release branch (RC or otherwise) `vXXXXXX-RC` (whatever version it was) is updated to reflect the version that you're currently working to release. Again, this only occurs whenever the first line in your `CHANGELOG.md` file is for an RC release.
+
 ---
 
 ### What does Phing save me from doing manually?
