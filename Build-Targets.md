@@ -2,11 +2,9 @@
 
 #### Build-Related Targets
 
-- `$ phing` or `$ phing build` (default). This runs all build-related routines, except for `i18n-pots.xml`. Another difference is that `version-tokens.xml` that would normally run in the base directory when doing a full build, is excluded, and instead `version-tokens.xml` runs in the `~.build` directory only, which means that it only impacts the final zip distro for testing purposes.
+- `$ phing` or `$ phing build` (default). This runs all build-related routines, except for `i18n-pots.xml`. Another difference is that `version-tokens.xml` that would normally run in the base directory when doing a full build, is excluded, and instead `version-tokens.xml` runs in the `~.build` directory only, which means that it only impacts the final zip.
 
-  ***Note:** `version-tokens.xml` will force a version bump using `%y%m%d.%now` notation in the final build directory; i.e., it forces a version change (in the zip file) from one build to the next — making this the proper way to build for testing purposes.*
-
-  *However, if you need to force a specific version, you can override this behavior using the following.*
+  ***Note:** `version-tokens.xml` will force a version bump using `%y%m%d.%now` notation in the final build directory; i.e., it forces a version change (in the zip file) from one build to the next — making this the proper way to build for testing purposes. If you need to force a specific version, you can override this behavior using the following.*
 
   ```shell
   $ phing build -D _project_build_version=XXXXXX
